@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c170f8a4f2a26c44aa2637a42df12e2, type: 3}
+  m_Name: NPC1
+  m_EditorClassIdentifier: 
+  actor: {fileID: 0}
+  speakerSprite: {fileID: 0}
+  sentence: 
+  dialogues:
+  - actorName: "mo\xE7a"
+    profile: {fileID: 21300000, guid: d39e50f786b96134a8217a6910688c32, type: 3}
+    sentence:
+      portuguese: Olaaa
+      english: HELLO
+      spanish: HOLA
+  - actorName: heroi
+    profile: {fileID: 21300000, guid: 2b4752bce841cc74bb73820ce5212d34, type: 3}
+    sentence:
+      portuguese: PORT
+      english: ENGLE
+      spanish: SPAN
+  - actorName: Azul
+    profile: {fileID: -6826285529842234056, guid: ee0f39e5dd49ec64e85cd7781fc008c4, type: 3}
+    sentence:
+      portuguese: asdasdasdasdasdasd
+      english: 
+      spanish: 
+  - actorName: xcxc
+    profile: {fileID: 21300000, guid: d5eb422672988ef4f84db589a4643f80, type: 3}
+    sentence:
+      portuguese: asdasd
+      english: 
+      spanish: 
